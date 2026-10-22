@@ -3,6 +3,15 @@
   <channel>
     <title>Lichling for Mac</title>
     <item>
+      <title>Lichling 0.4.2</title>
+      <pubDate>Thu, 22 Oct 2026 17:08:14 GMT</pubDate>
+      <sparkle:version>0.4.2</sparkle:version>
+      <sparkle:shortVersionString>0.4.2</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+      <description>Shorter news, a News menu (Latest, Clear, Pause), and a hint that the news bubble opens the article.</description>
+      <enclosure url="https://github.com/markus-sanness/lichling-releases/releases/download/mac-v0.4.2/Lichling-mac.dmg" type="application/octet-stream" sparkle:edSignature="+udFNMIvbTMcsBt5Df1GJPvb15LC/rFjfZYB/IF877wD71KzPHhctKVlcJ4awTS19nh/L00+hwyeT+m3owoSAQ==" length="4892397"/>
+    </item>
+    <item>
       <title>Lichling 0.4.1</title>
       <pubDate>Tue, 13 Oct 2026 11:21:25 GMT</pubDate>
       <sparkle:version>0.4.1</sparkle:version>
