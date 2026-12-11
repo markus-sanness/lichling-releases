@@ -3,6 +3,15 @@
   <channel>
     <title>Lichling for Mac</title>
     <item>
+      <title>Lichling 0.5.0</title>
+      <pubDate>Fri, 11 Dec 2026 12:16:19 GMT</pubDate>
+      <sparkle:version>0.5.0</sparkle:version>
+      <sparkle:shortVersionString>0.5.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+      <description>Over 100 new emotes, visitors (raven mail, Lil&#x27; K.T., Sindragosa, Illidan, Tirion&#x27;s duel...), outfits, fishing, a Winter Veil snowman, the ledge, and more.</description>
+      <enclosure url="https://github.com/markus-sanness/lichling-releases/releases/download/mac-v0.5.0/Lichling-mac.dmg" type="application/octet-stream" sparkle:edSignature="/Rh1HDofLip+9Gg+D6LE3g82HAeXlKwu9NzD7tV29XBpDv4zcKdVm4wwNM4T0VV0hsI2fHQ+nnk5QTE4ooxxCA==" length="142300000"/>
+    </item>
+    <item>
       <title>Lichling 0.4.2</title>
       <pubDate>Thu, 22 Oct 2026 17:08:14 GMT</pubDate>
       <sparkle:version>0.4.2</sparkle:version>
@@ -19,15 +28,6 @@
       <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
       <description>A proper icon: the Lich King&#x27;s helm.</description>
       <enclosure url="https://github.com/markus-sanness/lichling-releases/releases/download/mac-v0.4.1/Lichling-mac.dmg" type="application/octet-stream" sparkle:edSignature="WocWrZEAYH0SdXNzKhJt8yUQEkBPp9cFomu5bI6kXxEj+QTfoBP9+Q3cYzTpy9b8b9o60HPbTJGsnoH9laaJCA==" length="4884747"/>
-    </item>
-    <item>
-      <title>Lichling 0.4.0</title>
-      <pubDate>Tue, 13 Oct 2026 11:10:52 GMT</pubDate>
-      <sparkle:version>0.4.0</sparkle:version>
-      <sparkle:shortVersionString>0.4.0</sparkle:shortVersionString>
-      <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
-      <description>First Mac version: he lives on your Dock.</description>
-      <enclosure url="https://github.com/markus-sanness/lichling-releases/releases/download/mac-v0.4.0/Lichling-mac.dmg" type="application/octet-stream" sparkle:edSignature="zg1owbfgPYhQeJ/RjgEuSq6A/Hzlz6sWGfCGLvDOhZl4fhOUWJKUQT2WJwkWBUNjBr/JTbRTvA54cyJf2dnmCg==" length="4846688"/>
     </item>
   </channel>
 </rss>
